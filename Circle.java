@@ -7,10 +7,10 @@ public class Circle {
     public Circle(double radius){
         this.radius = radius;
     }
-    public double getRadius(){
+    private double getRadius(){
         return radius;
     }
-    public double getArea(){
+    protected double getArea(){
         return Math.pow(radius,2)*pi;
     }
 }
